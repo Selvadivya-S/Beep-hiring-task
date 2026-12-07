@@ -1,22 +1,37 @@
-# Beep job feed — Backend track
+# Beep Job Feed | Backend Engineering
 
-A small Python job feed containing 325 fictional job posts. The feed normalizes city names, identifies fresher-friendly roles, removes duplicates, and supports filtering.
+A lightweight Python API designed to simplify fresher job discovery through reliable data processing, intelligent filtering, and keyword-based search.
 
-## Run tests
+Built around 325 fictional job listings as part of the Beep Engineering Hiring Task.
 
+## Key Features
+- City normalization with case-insensitive alias handling.
+- Experience parsing and fresher-friendly job identification.
+- Duplicate detection and URL normalization.
+- City-based filtering and keyword-driven job search.
+- JSON responses with newest-first sorting.
+
+## Tech Stack
+Python · JSON · Pytest · Python Standard Library
+
+## Getting Started
+
+**Install and test**
 ```bash
 python -m pip install pytest
 python -m pytest -q
 ```
 
-## Run the API
-
-No third-party web framework is required; the API uses Python's standard library.
-
+**Start the API**
 ```bash
 python app.py
 ```
 
-Open `http://127.0.0.1:8000/jobs` or filter with `http://127.0.0.1:8000/jobs?city=Pune&q=analyst`.
+**API:** `http://127.0.0.1:8000/jobs`
 
-The endpoint returns fresher-friendly jobs as JSON, sorted newest first. `city` is optional and `q` searches job titles case-insensitively.
+**Search example:** `/jobs?city=Pune&q=analyst`
+
+## Engineering Focus
+Reusable search logic, consistent data handling, minimal dependencies, and maintainable backend design.
+
+*Beep Engineering Hiring Task | Backend Track*
