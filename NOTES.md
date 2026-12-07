@@ -1,0 +1,8 @@
+- `normalize_city` handled aliases case-sensitively; it now trims whitespace and normalizes casing before alias lookup.
+- `min_years` selected the last number in a range; it now selects the smallest numeric value.
+- `dedupe` compared raw fields; it now compares company, title, and normalized city case-insensitively.
+- URL canonicalization removes UTM/tracking parameters and fragments when URL fallback identity is needed.
+- Added `search(jobs, city=None, role_contains=None, fresher_only=True)` with city and title filtering.
+- Search results are sorted newest first using `posted_on` (or `date` when available).
+- Added a dependency-free HTTP endpoint: `GET /jobs?city=Pune&q=analyst` in `app.py`.
+- Kept the supplied tests unchanged; no existing feed functionality was discarded.
